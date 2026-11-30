@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b0bc1e4f89c9721c67672c2",
+    "id": "6b0d1cfa2106d44ec8af21bd",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/0Az3UVXxb7Sh1PdM4lKl_fVp_Y8kPVWI6slILuF2mZg/6b0bc1e4f89c9721c67672c2.json",
-    "markdown_endpoint": "https://serpapi.com/searches/0Az3UVXxb7Sh1PdM4lKl_fVp_Y8kPVWI6slILuF2mZg/6b0bc1e4f89c9721c67672c2.md",
-    "created_at": "2026-11-29 06:10:44 UTC",
-    "processed_at": "2026-11-29 06:10:44 UTC",
+    "json_endpoint": "https://serpapi.com/searches/Nqer3ioPSR4q7AFocArOw_YboPi0_rS-pPoZu7UsiEo/6b0d1cfa2106d44ec8af21bd.json",
+    "markdown_endpoint": "https://serpapi.com/searches/Nqer3ioPSR4q7AFocArOw_YboPi0_rS-pPoZu7UsiEo/6b0d1cfa2106d44ec8af21bd.md",
+    "created_at": "2026-11-30 06:51:38 UTC",
+    "processed_at": "2026-11-30 06:51:38 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=Maj9ubYAAAAJ&hl=en",
-    "raw_html_file": "https://serpapi.com/searches/0Az3UVXxb7Sh1PdM4lKl_fVp_Y8kPVWI6slILuF2mZg/6b0bc1e4f89c9721c67672c2.html",
-    "total_time_taken": 6.47
+    "raw_html_file": "https://serpapi.com/searches/Nqer3ioPSR4q7AFocArOw_YboPi0_rS-pPoZu7UsiEo/6b0d1cfa2106d44ec8af21bd.html",
+    "total_time_taken": 3.75
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -47,7 +47,7 @@
       "authors": "M Cebral-Loureda, E Tamés-Muñoz, A Hernández-Baqueiro",
       "publication": "International journal of environmental research and public health 19 (5), 2586, 2022",
       "cited_by": {
-        "value": 50,
+        "value": 52,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15406956490543785490",
         "serpapi_link": "https://serpapi.com/search.json?cites=15406956490543785490&engine=google_scholar&hl=en",
         "cites_id": "15406956490543785490"
@@ -61,7 +61,7 @@
       "authors": "MA Blanco-Ríos, MO Candela-Leal, C Orozco-Romo, P Remis-Serna, ...",
       "publication": "Frontiers in Human Neuroscience 18, 1319574, 2024",
       "cited_by": {
-        "value": 42,
+        "value": 43,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6591095613140752943",
         "serpapi_link": "https://serpapi.com/search.json?cites=6591095613140752943&engine=google_scholar&hl=en",
         "cites_id": "6591095613140752943"
@@ -325,8 +325,8 @@
     "table": [
       {
         "citations": {
-          "all": 308,
-          "since_2021": 284
+          "all": 311,
+          "since_2021": 287
         }
       },
       {
@@ -365,7 +365,7 @@
       },
       {
         "year": 2024,
-        "citations": 66
+        "citations": 68
       },
       {
         "year": 2025,
@@ -373,7 +373,7 @@
       },
       {
         "year": 2026,
-        "citations": 79
+        "citations": 80
       }
     ]
   },
