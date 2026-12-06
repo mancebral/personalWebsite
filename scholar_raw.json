@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b13b0c5602a0cea639ce6b2",
+    "id": "6b14ff259ab6f24cbccfbaad",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/VL_VphmT6EmEAysN2Y4kpQ0P7cyk64BaCf3OfG2Y6yA/6b13b0c5602a0cea639ce6b2.json",
-    "markdown_endpoint": "https://serpapi.com/searches/VL_VphmT6EmEAysN2Y4kpQ0P7cyk64BaCf3OfG2Y6yA/6b13b0c5602a0cea639ce6b2.md",
-    "created_at": "2026-12-05 06:35:49 UTC",
-    "processed_at": "2026-12-05 06:35:49 UTC",
+    "json_endpoint": "https://serpapi.com/searches/hNwiqDQjyMGCgSweAxFIAZlzLM281Uxwfb9-3PzakR8/6b14ff259ab6f24cbccfbaad.json",
+    "markdown_endpoint": "https://serpapi.com/searches/hNwiqDQjyMGCgSweAxFIAZlzLM281Uxwfb9-3PzakR8/6b14ff259ab6f24cbccfbaad.md",
+    "created_at": "2026-12-06 06:22:29 UTC",
+    "processed_at": "2026-12-06 06:22:29 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=Maj9ubYAAAAJ&hl=en",
-    "raw_html_file": "https://serpapi.com/searches/VL_VphmT6EmEAysN2Y4kpQ0P7cyk64BaCf3OfG2Y6yA/6b13b0c5602a0cea639ce6b2.html",
-    "total_time_taken": 0.35
+    "raw_html_file": "https://serpapi.com/searches/hNwiqDQjyMGCgSweAxFIAZlzLM281Uxwfb9-3PzakR8/6b14ff259ab6f24cbccfbaad.html",
+    "total_time_taken": 0.47
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -187,7 +187,7 @@
       "authors": "M Cebral-Loureda, MT Lee, A Hernández-Baqueiro, T Lomas, ...",
       "publication": "Methods in psychology 11, 100153, 2024",
       "cited_by": {
-        "value": 8,
+        "value": 9,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17209127931677487993",
         "serpapi_link": "https://serpapi.com/search.json?cites=17209127931677487993&engine=google_scholar&hl=en",
         "cites_id": "17209127931677487993"
@@ -325,8 +325,8 @@
     "table": [
       {
         "citations": {
-          "all": 319,
-          "since_2021": 295
+          "all": 320,
+          "since_2021": 296
         }
       },
       {
@@ -369,7 +369,7 @@
       },
       {
         "year": 2025,
-        "citations": 80
+        "citations": 81
       },
       {
         "year": 2026,
@@ -402,15 +402,6 @@
       "thumbnail": "https://scholar.google.com/citations/images/avatar_scholar_56.png"
     },
     {
-      "name": "Jorge De-J. Lozoya-Santos",
-      "link": "https://scholar.google.com/citations?user=IA_gu48AAAAJ&hl=en",
-      "serpapi_link": "https://serpapi.com/search.json?author_id=IA_gu48AAAAJ&engine=google_scholar_author&hl=en",
-      "author_id": "IA_gu48AAAAJ",
-      "affiliations": "Tecnológico de Monterrey",
-      "email": "Verified email at tec.mx",
-      "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=IA_gu48AAAAJ&citpid=2"
-    },
-    {
       "name": "Enrique Tamés-Muñoz",
       "link": "https://scholar.google.com/citations?user=GkFlDxkAAAAJ&hl=en",
       "serpapi_link": "https://serpapi.com/search.json?author_id=GkFlDxkAAAAJ&engine=google_scholar_author&hl=en",
@@ -418,6 +409,15 @@
       "affiliations": "EGADE Business School, Tecnológico de Monterrey",
       "email": "Verified email at tec.mx",
       "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=GkFlDxkAAAAJ&citpid=1"
+    },
+    {
+      "name": "Jorge De-J. Lozoya-Santos",
+      "link": "https://scholar.google.com/citations?user=IA_gu48AAAAJ&hl=en",
+      "serpapi_link": "https://serpapi.com/search.json?author_id=IA_gu48AAAAJ&engine=google_scholar_author&hl=en",
+      "author_id": "IA_gu48AAAAJ",
+      "affiliations": "Tecnológico de Monterrey",
+      "email": "Verified email at tec.mx",
+      "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=IA_gu48AAAAJ&citpid=2"
     },
     {
       "name": "Milton Candela",
