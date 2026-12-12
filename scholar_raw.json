@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b1c02aea5b116ba3ad999dc",
+    "id": "6b1d5348bb85f36718097d60",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/Dra4VnhRs2UDI26euU9jt-judJFTz9tSlHpBXzy_hfs/6b1c02aea5b116ba3ad999dc.json",
-    "markdown_endpoint": "https://serpapi.com/searches/Dra4VnhRs2UDI26euU9jt-judJFTz9tSlHpBXzy_hfs/6b1c02aea5b116ba3ad999dc.md",
-    "created_at": "2026-12-11 14:03:26 UTC",
-    "processed_at": "2026-12-11 14:03:26 UTC",
+    "json_endpoint": "https://serpapi.com/searches/pifF-EA2FGEtAkAeArgZD0z5lXXg3SQToj9D8Le3gcc/6b1d5348bb85f36718097d60.json",
+    "markdown_endpoint": "https://serpapi.com/searches/pifF-EA2FGEtAkAeArgZD0z5lXXg3SQToj9D8Le3gcc/6b1d5348bb85f36718097d60.md",
+    "created_at": "2026-12-12 13:59:36 UTC",
+    "processed_at": "2026-12-12 13:59:36 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=Maj9ubYAAAAJ&hl=en",
-    "raw_html_file": "https://serpapi.com/searches/Dra4VnhRs2UDI26euU9jt-judJFTz9tSlHpBXzy_hfs/6b1c02aea5b116ba3ad999dc.html",
-    "total_time_taken": 2.38
+    "raw_html_file": "https://serpapi.com/searches/pifF-EA2FGEtAkAeArgZD0z5lXXg3SQToj9D8Le3gcc/6b1d5348bb85f36718097d60.html",
+    "total_time_taken": 1.62
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -47,7 +47,7 @@
       "authors": "M Cebral-Loureda, E Tamés-Muñoz, A Hernández-Baqueiro",
       "publication": "International journal of environmental research and public health 19 (5), 2586, 2022",
       "cited_by": {
-        "value": 56,
+        "value": 57,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15406956490543785490",
         "serpapi_link": "https://serpapi.com/search.json?cites=15406956490543785490&engine=google_scholar&hl=en",
         "cites_id": "15406956490543785490"
@@ -325,8 +325,8 @@
     "table": [
       {
         "citations": {
-          "all": 321,
-          "since_2021": 298
+          "all": 322,
+          "since_2021": 299
         }
       },
       {
@@ -373,7 +373,7 @@
       },
       {
         "year": 2026,
-        "citations": 85
+        "citations": 86
       }
     ]
   },
