@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b1e8b33fc92482b9a543613",
+    "id": "6b1fe82793a73f4ed01e3bd6",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/SgLtYsZCWKFm0780PiI-1F-O1QLmD16Ry0wvvOcYU9Q/6b1e8b33fc92482b9a543613.json",
-    "markdown_endpoint": "https://serpapi.com/searches/SgLtYsZCWKFm0780PiI-1F-O1QLmD16Ry0wvvOcYU9Q/6b1e8b33fc92482b9a543613.md",
-    "created_at": "2026-12-13 12:10:27 UTC",
-    "processed_at": "2026-12-13 12:10:27 UTC",
+    "json_endpoint": "https://serpapi.com/searches/3Zm3mbrjL_VQ0o09cmM98yfmtMlmhOeTomyW7Lgb1LY/6b1fe82793a73f4ed01e3bd6.json",
+    "markdown_endpoint": "https://serpapi.com/searches/3Zm3mbrjL_VQ0o09cmM98yfmtMlmhOeTomyW7Lgb1LY/6b1fe82793a73f4ed01e3bd6.md",
+    "created_at": "2026-12-14 12:59:19 UTC",
+    "processed_at": "2026-12-14 12:59:19 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=Maj9ubYAAAAJ&hl=en",
-    "raw_html_file": "https://serpapi.com/searches/SgLtYsZCWKFm0780PiI-1F-O1QLmD16Ry0wvvOcYU9Q/6b1e8b33fc92482b9a543613.html",
-    "total_time_taken": 1.2
+    "raw_html_file": "https://serpapi.com/searches/3Zm3mbrjL_VQ0o09cmM98yfmtMlmhOeTomyW7Lgb1LY/6b1fe82793a73f4ed01e3bd6.html",
+    "total_time_taken": 0.3
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -117,7 +117,7 @@
       "authors": "P Ricaurte, M Zasso, M Cebral-Loureda",
       "publication": "What AI can do: strengths and limitations of artificial intelligence, 39-57, 2023",
       "cited_by": {
-        "value": 14,
+        "value": 15,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4540386280060214624",
         "serpapi_link": "https://serpapi.com/search.json?cites=4540386280060214624&engine=google_scholar&hl=en",
         "cites_id": "4540386280060214624"
@@ -325,8 +325,8 @@
     "table": [
       {
         "citations": {
-          "all": 322,
-          "since_2021": 299
+          "all": 323,
+          "since_2021": 300
         }
       },
       {
@@ -373,7 +373,7 @@
       },
       {
         "year": 2026,
-        "citations": 86
+        "citations": 87
       }
     ]
   },
