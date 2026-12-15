@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b1fe82793a73f4ed01e3bd6",
+    "id": "6b218b8b38aa7a065b5e6f91",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/3Zm3mbrjL_VQ0o09cmM98yfmtMlmhOeTomyW7Lgb1LY/6b1fe82793a73f4ed01e3bd6.json",
-    "markdown_endpoint": "https://serpapi.com/searches/3Zm3mbrjL_VQ0o09cmM98yfmtMlmhOeTomyW7Lgb1LY/6b1fe82793a73f4ed01e3bd6.md",
-    "created_at": "2026-12-14 12:59:19 UTC",
-    "processed_at": "2026-12-14 12:59:19 UTC",
+    "json_endpoint": "https://serpapi.com/searches/Y6koUyffE-gkVk9QTwr43WV9qhopmiWamkmmBQW1TJM/6b218b8b38aa7a065b5e6f91.json",
+    "markdown_endpoint": "https://serpapi.com/searches/Y6koUyffE-gkVk9QTwr43WV9qhopmiWamkmmBQW1TJM/6b218b8b38aa7a065b5e6f91.md",
+    "created_at": "2026-12-15 18:48:43 UTC",
+    "processed_at": "2026-12-15 18:48:43 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=Maj9ubYAAAAJ&hl=en",
-    "raw_html_file": "https://serpapi.com/searches/3Zm3mbrjL_VQ0o09cmM98yfmtMlmhOeTomyW7Lgb1LY/6b1fe82793a73f4ed01e3bd6.html",
-    "total_time_taken": 0.3
+    "raw_html_file": "https://serpapi.com/searches/Y6koUyffE-gkVk9QTwr43WV9qhopmiWamkmmBQW1TJM/6b218b8b38aa7a065b5e6f91.html",
+    "total_time_taken": 2.09
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -75,7 +75,7 @@
       "authors": "GE Sued Palmeiro, M Cebral-Loureda",
       "publication": "Revista de Comunicación y Salud 10 (2), 2020",
       "cited_by": {
-        "value": 31,
+        "value": 32,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17777793104997801396,12921393424808564198",
         "serpapi_link": "https://serpapi.com/search.json?cites=17777793104997801396%2C12921393424808564198&engine=google_scholar&hl=en",
         "cites_id": "17777793104997801396,12921393424808564198"
@@ -325,8 +325,8 @@
     "table": [
       {
         "citations": {
-          "all": 323,
-          "since_2021": 300
+          "all": 324,
+          "since_2021": 301
         }
       },
       {
@@ -369,7 +369,7 @@
       },
       {
         "year": 2025,
-        "citations": 82
+        "citations": 83
       },
       {
         "year": 2026,
