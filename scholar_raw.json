@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b24b5bf40fad45e9f9913f4",
+    "id": "6b2605f5e49cad115abbca6c",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/x5GYLzGvLCquST_z-6fkbPhN8ZFIM7cIDhTe6uFyfqA/6b24b5bf40fad45e9f9913f4.json",
-    "markdown_endpoint": "https://serpapi.com/searches/x5GYLzGvLCquST_z-6fkbPhN8ZFIM7cIDhTe6uFyfqA/6b24b5bf40fad45e9f9913f4.md",
-    "created_at": "2026-12-18 04:25:35 UTC",
-    "processed_at": "2026-12-18 04:25:35 UTC",
+    "json_endpoint": "https://serpapi.com/searches/DxqWeI2vEAFkYWjUM7iygW56PyW4Khykxje0J8QQqpw/6b2605f5e49cad115abbca6c.json",
+    "markdown_endpoint": "https://serpapi.com/searches/DxqWeI2vEAFkYWjUM7iygW56PyW4Khykxje0J8QQqpw/6b2605f5e49cad115abbca6c.md",
+    "created_at": "2026-12-19 04:20:05 UTC",
+    "processed_at": "2026-12-19 04:20:05 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=Maj9ubYAAAAJ&hl=en",
-    "raw_html_file": "https://serpapi.com/searches/x5GYLzGvLCquST_z-6fkbPhN8ZFIM7cIDhTe6uFyfqA/6b24b5bf40fad45e9f9913f4.html",
-    "total_time_taken": 5.99
+    "raw_html_file": "https://serpapi.com/searches/DxqWeI2vEAFkYWjUM7iygW56PyW4Khykxje0J8QQqpw/6b2605f5e49cad115abbca6c.html",
+    "total_time_taken": 3.72
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -47,7 +47,7 @@
       "authors": "M Cebral-Loureda, E Tamés-Muñoz, A Hernández-Baqueiro",
       "publication": "International journal of environmental research and public health 19 (5), 2586, 2022",
       "cited_by": {
-        "value": 57,
+        "value": 58,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15406956490543785490",
         "serpapi_link": "https://serpapi.com/search.json?cites=15406956490543785490&engine=google_scholar&hl=en",
         "cites_id": "15406956490543785490"
@@ -325,8 +325,8 @@
     "table": [
       {
         "citations": {
-          "all": 324,
-          "since_2021": 301
+          "all": 326,
+          "since_2021": 304
         }
       },
       {
@@ -345,7 +345,7 @@
     "graph": [
       {
         "year": 2016,
-        "citations": 12
+        "citations": 10
       },
       {
         "year": 2019,
@@ -369,11 +369,11 @@
       },
       {
         "year": 2025,
-        "citations": 83
+        "citations": 85
       },
       {
         "year": 2026,
-        "citations": 87
+        "citations": 88
       }
     ]
   },
@@ -492,15 +492,6 @@
       "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=oZmFEYYAAAAJ&citpid=2"
     },
     {
-      "name": "Tim Lomas",
-      "link": "https://scholar.google.com/citations?user=rFLmbpcAAAAJ&hl=en",
-      "serpapi_link": "https://serpapi.com/search.json?author_id=rFLmbpcAAAAJ&engine=google_scholar_author&hl=en",
-      "author_id": "rFLmbpcAAAAJ",
-      "affiliations": "Harvard University",
-      "email": "Verified email at hsph.harvard.edu",
-      "thumbnail": "https://scholar.google.com/citations/images/avatar_scholar_56.png"
-    },
-    {
       "name": "Mariana Reyes Abundes",
       "link": "https://scholar.google.com/citations?user=DO9J0SQAAAAJ&hl=en",
       "serpapi_link": "https://serpapi.com/search.json?author_id=DO9J0SQAAAAJ&engine=google_scholar_author&hl=en",
@@ -508,6 +499,15 @@
       "affiliations": "Estudiante de doctorado, Tecnológico de Monterrey",
       "email": "Verified email at itesm.mx",
       "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=DO9J0SQAAAAJ&citpid=5"
+    },
+    {
+      "name": "Tim Lomas",
+      "link": "https://scholar.google.com/citations?user=rFLmbpcAAAAJ&hl=en",
+      "serpapi_link": "https://serpapi.com/search.json?author_id=rFLmbpcAAAAJ&engine=google_scholar_author&hl=en",
+      "author_id": "rFLmbpcAAAAJ",
+      "affiliations": "Harvard University",
+      "email": "Verified email at hsph.harvard.edu",
+      "thumbnail": "https://scholar.google.com/citations/images/avatar_scholar_56.png"
     },
     {
       "name": "Héctor G. Ceballos Cancino",
@@ -519,15 +519,6 @@
       "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=ok9bB_kAAAAJ&citpid=1"
     },
     {
-      "name": "Paola Ricaurte",
-      "link": "https://scholar.google.com/citations?user=Td3Gz8gAAAAJ&hl=en",
-      "serpapi_link": "https://serpapi.com/search.json?author_id=Td3Gz8gAAAAJ&engine=google_scholar_author&hl=en",
-      "author_id": "Td3Gz8gAAAAJ",
-      "affiliations": "Tecnológico de Monterrey, Berkman Klein Center for Internet & Society",
-      "email": "Verified email at cyber.harvard.edu",
-      "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=Td3Gz8gAAAAJ&citpid=24"
-    },
-    {
       "name": "Nohemi Lugo Rodríguez",
       "link": "https://scholar.google.com/citations?user=QdvMMgsAAAAJ&hl=en",
       "serpapi_link": "https://serpapi.com/search.json?author_id=QdvMMgsAAAAJ&engine=google_scholar_author&hl=en",
@@ -535,6 +526,15 @@
       "affiliations": "Depto. de medios y cultura digital. Tecnológico de Monterrey, Campus Querétaro.",
       "email": "Verified email at tec.mx",
       "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=QdvMMgsAAAAJ&citpid=2"
+    },
+    {
+      "name": "Paola Ricaurte",
+      "link": "https://scholar.google.com/citations?user=Td3Gz8gAAAAJ&hl=en",
+      "serpapi_link": "https://serpapi.com/search.json?author_id=Td3Gz8gAAAAJ&engine=google_scholar_author&hl=en",
+      "author_id": "Td3Gz8gAAAAJ",
+      "affiliations": "Tecnológico de Monterrey, Berkman Klein Center for Internet & Society",
+      "email": "Verified email at cyber.harvard.edu",
+      "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=Td3Gz8gAAAAJ&citpid=24"
     },
     {
       "name": "Javier M. Antelis",
