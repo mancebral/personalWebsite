@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b28ac16a9fcce5e14c782ed",
+    "id": "6b2a105b7d1233365ed593e2",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/dxX8WwKLrpc2N4jFHg6Q69JQAO2AiGQfolKtO9poFD4/6b28ac16a9fcce5e14c782ed.json",
-    "markdown_endpoint": "https://serpapi.com/searches/dxX8WwKLrpc2N4jFHg6Q69JQAO2AiGQfolKtO9poFD4/6b28ac16a9fcce5e14c782ed.md",
-    "created_at": "2026-12-21 04:33:26 UTC",
-    "processed_at": "2026-12-21 04:33:26 UTC",
+    "json_endpoint": "https://serpapi.com/searches/7aGHwY2PQa0ivu8MgJbr52t91NstxDgUq1VFG2pIsSQ/6b2a105b7d1233365ed593e2.json",
+    "markdown_endpoint": "https://serpapi.com/searches/7aGHwY2PQa0ivu8MgJbr52t91NstxDgUq1VFG2pIsSQ/6b2a105b7d1233365ed593e2.md",
+    "created_at": "2026-12-22 05:53:31 UTC",
+    "processed_at": "2026-12-22 05:53:31 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=Maj9ubYAAAAJ&hl=en",
-    "raw_html_file": "https://serpapi.com/searches/dxX8WwKLrpc2N4jFHg6Q69JQAO2AiGQfolKtO9poFD4/6b28ac16a9fcce5e14c782ed.html",
-    "total_time_taken": 6.54
+    "raw_html_file": "https://serpapi.com/searches/7aGHwY2PQa0ivu8MgJbr52t91NstxDgUq1VFG2pIsSQ/6b2a105b7d1233365ed593e2.html",
+    "total_time_taken": 0.36
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -47,7 +47,7 @@
       "authors": "M Cebral-Loureda, E Tamés-Muñoz, A Hernández-Baqueiro",
       "publication": "International journal of environmental research and public health 19 (5), 2586, 2022",
       "cited_by": {
-        "value": 57,
+        "value": 58,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15406956490543785490",
         "serpapi_link": "https://serpapi.com/search.json?cites=15406956490543785490&engine=google_scholar&hl=en",
         "cites_id": "15406956490543785490"
@@ -325,7 +325,7 @@
     "table": [
       {
         "citations": {
-          "all": 325,
+          "all": 326,
           "since_2021": 304
         }
       },
