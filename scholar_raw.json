@@ -1,14 +1,14 @@
 {
   "search_metadata": {
-    "id": "6b3495fb25c6574859548183",
+    "id": "6b35e7f8fd59913b89ee417c",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/sIm4is3r3COhpfH5opgYQ7Htkn5qWOKP4kQjZ2V-xVc/6b3495fb25c6574859548183.json",
-    "markdown_endpoint": "https://serpapi.com/searches/sIm4is3r3COhpfH5opgYQ7Htkn5qWOKP4kQjZ2V-xVc/6b3495fb25c6574859548183.md",
-    "created_at": "2026-12-30 05:26:19 UTC",
-    "processed_at": "2026-12-30 05:26:19 UTC",
+    "json_endpoint": "https://serpapi.com/searches/JZP8FrWXTdoEky5T35fGUaYdUCjkPitnFsUTUpnWuDU/6b35e7f8fd59913b89ee417c.json",
+    "markdown_endpoint": "https://serpapi.com/searches/JZP8FrWXTdoEky5T35fGUaYdUCjkPitnFsUTUpnWuDU/6b35e7f8fd59913b89ee417c.md",
+    "created_at": "2026-12-31 05:28:24 UTC",
+    "processed_at": "2026-12-31 05:28:24 UTC",
     "google_scholar_author_url": "https://scholar.google.com/citations?user=Maj9ubYAAAAJ&hl=en",
-    "raw_html_file": "https://serpapi.com/searches/sIm4is3r3COhpfH5opgYQ7Htkn5qWOKP4kQjZ2V-xVc/6b3495fb25c6574859548183.html",
-    "total_time_taken": 1.91
+    "raw_html_file": "https://serpapi.com/searches/JZP8FrWXTdoEky5T35fGUaYdUCjkPitnFsUTUpnWuDU/6b35e7f8fd59913b89ee417c.html",
+    "total_time_taken": 0.99
   },
   "search_parameters": {
     "engine": "google_scholar_author",
@@ -326,7 +326,7 @@
       {
         "citations": {
           "all": 328,
-          "since_2021": 316
+          "since_2021": 317
         }
       },
       {
@@ -361,7 +361,7 @@
       },
       {
         "year": 2025,
-        "citations": 93
+        "citations": 94
       },
       {
         "year": 2026,
@@ -511,6 +511,15 @@
       "thumbnail": "https://scholar.google.com/citations/images/avatar_scholar_56.png"
     },
     {
+      "name": "Matthew T. Lee",
+      "link": "https://scholar.google.com/citations?user=l4Usy2EAAAAJ&hl=en",
+      "serpapi_link": "https://serpapi.com/search.json?author_id=l4Usy2EAAAAJ&engine=google_scholar_author&hl=en",
+      "author_id": "l4Usy2EAAAAJ",
+      "affiliations": "Professor of the Social Sciences and Humanities, Baylor University",
+      "email": "Verified email at uakron.edu",
+      "thumbnail": "https://scholar.google.com/citations/images/avatar_scholar_56.png"
+    },
+    {
       "name": "Héctor G. Ceballos Cancino",
       "link": "https://scholar.google.com/citations?user=ok9bB_kAAAAJ&hl=en",
       "serpapi_link": "https://serpapi.com/search.json?author_id=ok9bB_kAAAAJ&engine=google_scholar_author&hl=en",
@@ -545,15 +554,6 @@
       "affiliations": "Tecnologico de Monterrey",
       "email": "Verified email at tec.mx",
       "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=swWRcRQAAAAJ&citpid=1"
-    },
-    {
-      "name": "Joanna Alvarado-Uribe",
-      "link": "https://scholar.google.com/citations?user=4tax0PIAAAAJ&hl=en",
-      "serpapi_link": "https://serpapi.com/search.json?author_id=4tax0PIAAAAJ&engine=google_scholar_author&hl=en",
-      "author_id": "4tax0PIAAAAJ",
-      "affiliations": "Tecnologico de Monterrey, School of Engineering and Sciences",
-      "email": "Verified email at tec.mx",
-      "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=small_photo&user=4tax0PIAAAAJ&citpid=2"
     }
   ],
   "serpapi_pagination": {
